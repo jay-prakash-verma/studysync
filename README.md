@@ -1,0 +1,2 @@
+# studysync
+my first project
